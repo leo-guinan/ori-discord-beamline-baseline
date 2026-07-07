@@ -15,16 +15,20 @@ The purpose is to show what the bot can currently see, what analysis is being ru
 
 ## Current baseline
 
+Source: private export regenerated 2026-07-07T12:45:11Z (latest_export_update_receipt.json). Two channels remain inaccessible (🔐tasshin-log, computational-sandbox-class — see docs/PERMISSIONS_REQUEST.md).
+
 - Channel topology visible to bot: 91
-- Channels with exported message history: 5
-- Exported thread files: 6
+- Channels with exported message history: 78
+- Exported thread files: 39
 - Current redacted members visible: 111
 - Distinct historical authors in exported rows: 127
-- Message/thread rows exported: 13389
-- Direct relationship edges: 5848
-- Indirect/co-presence edges: 1465
-- Transmission units: 6091
-- Receiver-surprisal emitted records: 369
+- Message/thread rows exported: 79698
+- Direct interaction events (reply/mention/reaction): 29501
+- Direct relationship pairs (undirected, aggregated): 653
+- Indirect/co-presence edges: 5285
+- Transmission units: 32146
+- Receiver-surprisal emitted records: 2043
+- Public interaction graph: 80 nodes, 603 edges (top-80 by weighted degree; see docs/interaction_graph_public.html)
 
 ## Public data files
 
