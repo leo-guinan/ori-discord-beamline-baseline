@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-07-07T10:50:39.289598+00:00",
+  "guild_id": "1344300408893345863",
+  "raw_message_content_included": false,
+  "discord_user_ids_included": false,
+  "channel_topology_count": 91,
+  "channels_with_message_history": 5,
+  "thread_files_with_message_history": 6,
+  "redacted_members_visible_current": 111,
+  "distinct_historical_authors": 127,
+  "message_rows": 13389,
+  "reactions_rows": 2400,
+  "attachments_rows": 520,
+  "direct_edges": 5848,
+  "indirect_edges": 1465,
+  "transmission_units": 6091,
+  "receiver_surprisal_emitted_records": 369,
+  "message_timestamp_min": "2025-02-26T13:48:23.433000+00:00",
+  "message_timestamp_max": "2026-07-06T20:25:41.325000+00:00"
+}
