@@ -11,3 +11,7 @@ data/raw/
 raw/
 .env
 *.env
+
+# Large generated content export (issue #1): full message history.
+# Regenerate with scripts/generate_content.sh; not stored in git.
+data/public/content/
