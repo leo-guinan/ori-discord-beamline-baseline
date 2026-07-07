@@ -39,10 +39,35 @@ Source: private export regenerated 2026-07-07T12:45:11Z (latest_export_update_re
 - `data/public/direct_edges_anonymous.csv` — anonymous direct reply/mention/reaction edges.
 - `data/public/indirect_edges_anonymous.csv` — anonymous co-presence edges.
 - `data/public/receiver_surprisal_anonymous.csv` — anonymous dropped-signal calibration records.
+- `data/public/content/archive.json` — normalized full message export (issue #1; see below).
+
+## Issue #1 — normalized public content export (Defender / Omar)
+
+Issue: https://github.com/leo-guinan/ori-discord-beamline-baseline/issues/1
+
+A normalized message export, shaped to mirror Defender's CA archive so
+Discord / Slack / Twitter / Signal / WhatsApp all feed one consumer.
+
+Generate (runs on the private export, writes into this repo):
+
+    beamline-discord export-content --root <private export> --out .
+
+Outputs under ``data/public/content/``: ``archive.json`` (full history),
+``recent_24h.json``, ``recent_7d.json`` (windowed), ``archive_public_safe.json``
+(no message text). Each record: ``{id, user, message, timestamp, channel,
+mentions, reply_to, reactions}``. ``user`` is the pseudonymous Discord handle;
+numeric user IDs are excluded (including from inline ``<@ID>`` mentions in the
+text). The exact mirror schema is flagged for Defender confirmation — the CA
+archive was unreachable at build time. ``sync --private-root <export> --push``
+regenerates both the interaction graph and this content export every publish.
 
 ## Safety boundary
 
-No raw message text is published here. Evidence IDs and Discord user IDs are kept out of the public repo. The private export remains local until ORI explicitly decides a publication boundary.
+ORI Discord content is public by design: message text and the author's
+pseudonymous Discord handle are published. No raw message text, no numeric
+Discord user IDs (stripped from fields and from inline ``<@ID>`` mentions),
+no raw member records, no bot tokens. The private export remains local for
+full-content analysis.
 
 ## Local verification
 

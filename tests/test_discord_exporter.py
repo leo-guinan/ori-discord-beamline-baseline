@@ -2,6 +2,7 @@ import json
 from pathlib import Path
 
 from beamline_discord_exporter.cli import build_graphs, build_surprisal, build_weekly_review, export_fixture, init_repo
+from beamline_discord_exporter.content_export import build_content_export
 from beamline_discord_exporter.graphs import build_direct_edges, build_indirect_edges
 from beamline_discord_exporter.storage import ExportStore
 from beamline_discord_exporter.surprisal import build_receiver_surprisal, build_receiver_surprisal_audit, build_transmission_units
@@ -306,3 +307,87 @@ def test_weekly_review_writes_stratified_sample(tmp_path: Path) -> None:
 
     assert counts["audit_rows"] >= 1
     assert (tmp_path / "data" / "review" / "weekly_surprisal_review.json").exists()
+
+
+def test_export_content_normalizes_and_keeps_privacy_boundary(tmp_path: Path) -> None:
+    # assemble a minimal private export tree
+    raw = tmp_path / "data" / "raw"
+    raw.mkdir(parents=True)
+    (raw / "members_redacted.json").write_text(
+        json.dumps(
+            [
+                {"user_id": "123", "display_name": "Defender", "bot": False},
+                {"user_id": "456", "display_name": "Pixie", "bot": False},
+            ]
+        ),
+        encoding="utf-8",
+    )
+    (raw / "channels.json").write_text(
+        json.dumps(
+            [{"channel_id": "c1", "name": "general", "type": "TextChannel"}]
+        ),
+        encoding="utf-8",
+    )
+    msgs = raw / "messages"
+    msgs.mkdir()
+    (msgs / "c1.jsonl").write_text(
+        "\n".join(
+            json.dumps(m)
+            for m in [
+                {
+                    "message_id": "m1",
+                    "author_id": "123",
+                    "channel_id": "c1",
+                    "timestamp": "2026-07-06T00:00:00+00:00",
+                    "content": "hello <@456> world",
+                    "mention_user_ids": ["456"],
+                },
+                {
+                    "message_id": "m2",
+                    "author_id": "456",
+                    "channel_id": "c1",
+                    "timestamp": "2026-07-06T00:01:00+00:00",
+                    "content": "hi defender",
+                },
+            ]
+        ),
+        encoding="utf-8",
+    )
+
+    out = tmp_path / "out"
+    result = build_content_export(tmp_path, out)
+
+    assert result["total_messages"] == 2
+
+    archive = json.loads((out / "data" / "public" / "content" / "archive.json").read_text())
+    assert archive["schema"] == "ori-discord-mirror-v1"
+    assert len(archive["message"]) == 2
+
+    first = archive["message"][0]
+    assert first["user"] == "Pixie"
+    assert first["message"] == "hi defender"
+    assert first["channel"] == "general"
+    # the <@456> inline mention in m1 must be sanitized to @user
+    defender_msg = next(m for m in archive["message"] if m["user"] == "Defender")
+    assert "<@" not in defender_msg["message"]
+    assert defender_msg["message"] == "hello @user world"
+    # privacy boundary: no numeric user_id anywhere in published content
+    # (field-level or inside message text as <@ID>)
+    raw_members = json.loads(
+        (tmp_path / "data" / "raw" / "members_redacted.json").read_text()
+    )
+    idset = {m["user_id"] for m in raw_members}
+    dump = json.dumps(archive)
+    leaked = [i for i in idset if i in dump]
+    assert leaked == [], f"user ids leaked: {leaked}"
+
+    # public-safe variant drops message text but keeps pseudonyms
+    safe = json.loads(
+        (out / "data" / "public" / "content" / "archive_public_safe.json").read_text()
+    )
+    assert all("message" not in row for row in safe["message"])
+    assert any(row["user"] == "Defender" for row in safe["message"])
+
+    # private copy also carries content
+    priv = json.loads((tmp_path / "data" / "content" / "archive.json").read_text())
+    assert priv["message"][0]["message"] == "hi defender"

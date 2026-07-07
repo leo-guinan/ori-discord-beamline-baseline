@@ -10,6 +10,7 @@ from beamline_discord_exporter.github_sync import sync_to_git
 from beamline_discord_exporter.graphs import build_direct_edges, build_indirect_edges
 from beamline_discord_exporter.models import ChannelRecord, ExportManifest, MemberRecord, MessageRecord, RoleRecord
 from beamline_discord_exporter.public_graph import build_public_graph
+from beamline_discord_exporter.content_export import build_content_export
 from beamline_discord_exporter.storage import ExportStore
 from beamline_discord_exporter.surprisal import build_receiver_surprisal_audit
 
@@ -319,6 +320,9 @@ def build_parser() -> argparse.ArgumentParser:
     pubgraph.add_argument("--out", type=Path, default=Path("."), help="public repo root to write data/public + docs into")
     pubgraph.add_argument("--top-n", type=int, default=80)
     pubgraph.add_argument("--seed", type=int, default=17)
+    content = sub.add_parser("export-content")
+    content.add_argument("--root", type=Path, required=True, help="private export tree with data/raw/{messages,members_redacted,channels}.json")
+    content.add_argument("--out", type=Path, default=Path("."), help="public repo root to write data/public/content into")
     return parser
 
 
@@ -375,9 +379,12 @@ def main(argv: list[str] | None = None) -> None:
             seed=args.seed,
         )
         print(result)
+    elif args.command == "export-content":
+        result = build_content_export(args.root, args.out)
+        print(result)
     elif args.command == "sync":
-        # Keep the public-safe interaction graph current on every publish,
-        # if a private export tree is supplied.
+        # Keep the public-safe interaction graph and the normalized content
+        # export current on every publish, if a private export tree is supplied.
         if args.private_root is not None:
             private_edges = Path(args.private_root) / "data" / "derived" / "direct_edges.jsonl"
             if private_edges.exists():
@@ -385,6 +392,8 @@ def main(argv: list[str] | None = None) -> None:
                 print("public graph:", built)
             else:
                 print("public graph skipped: no derived direct edges at", private_edges)
+            content = build_content_export(args.private_root, args.root)
+            print("content export:", content)
         result = sync_to_git(args.root, message=args.message, push=args.push)
         print(result)
 
