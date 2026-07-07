@@ -1,0 +1,357 @@
+{
+  "schema": "ori-discord-mirror-v1",
+  "source": "open-research-institute-discord",
+  "window": "24h",
+  "generated_at": "2026-07-07T15:45:25.578396+00:00",
+  "message_count": 32,
+  "note": "Pseudonymous handles only; numeric user IDs excluded. Mirror of Defender CA archive shape (schema pending confirmation).",
+  "message": [
+    {
+      "id": "1524031092590641253",
+      "user": "leo.guinan",
+      "message": "this is probably the cleanest: https://app.grantmaking.ai/projects/8cc00858-cdaa-47aa-89ec-9263ac2132a9",
+      "timestamp": "2026-07-07T12:35:27.602000+00:00",
+      "channel": "⚙️leo-log",
+      "mentions": [
+        "Defender"
+      ],
+      "reply_to": "1524029098975039540",
+      "reactions": []
+    },
+    {
+      "id": "1524029098975039540",
+      "user": "Defender",
+      "message": "@user what is your current preferred entry point. Like if I wanted to credit you for building infra & such on https://www.psyop.report/about",
+      "timestamp": "2026-07-07T12:27:32.287000+00:00",
+      "channel": "⚙️leo-log",
+      "mentions": [
+        "leo.guinan"
+      ],
+      "reply_to": null,
+      "reactions": []
+    },
+    {
+      "id": "1524027877039800440",
+      "user": "Defender",
+      "message": "https://gnon.moe/content/consciousness-is-a-spook.html -> 404\n\nhttps://gnon.moe/content/computational-theology.html",
+      "timestamp": "2026-07-07T12:22:40.955000+00:00",
+      "channel": "⚜️olivia-log",
+      "mentions": [],
+      "reply_to": null,
+      "reactions": []
+    },
+    {
+      "id": "1524027754994073741",
+      "user": "Defender",
+      "message": "(all the links in the garden appear broken fyi https://gnon.moe/garden.html )",
+      "timestamp": "2026-07-07T12:22:11.857000+00:00",
+      "channel": "⚜️olivia-log",
+      "mentions": [],
+      "reply_to": null,
+      "reactions": []
+    },
+    {
+      "id": "1524027732717998140",
+      "user": "Defender",
+      "message": "This feels like a pretty strong \"researcher profile\" or \"ORI entry point\" https://shadowrebbe.substack.com/p/the-open-research-institute-onboarding",
+      "timestamp": "2026-07-07T12:22:06.546000+00:00",
+      "channel": "⚜️olivia-log",
+      "mentions": [],
+      "reply_to": null,
+      "reactions": []
+    },
+    {
+      "id": "1524027415817355334",
+      "user": "Defender",
+      "message": "@user I read the doc you guys made, I like it! \n\nwhat was the intention/expectation you had when you guys put this together? (I asked Benjamin something and I want to hear how it filtered through the wire to you)",
+      "timestamp": "2026-07-07T12:20:50.991000+00:00",
+      "channel": "⚜️olivia-log",
+      "mentions": [
+        "olivia."
+      ],
+      "reply_to": null,
+      "reactions": []
+    },
+    {
+      "id": "1524026807605792851",
+      "user": "Defender",
+      "message": "I didn't know a Buckie institute existed: https://www.bfi.org/about-fuller/",
+      "timestamp": "2026-07-07T12:18:25.982000+00:00",
+      "channel": "✍️defenders-log",
+      "mentions": [],
+      "reply_to": null,
+      "reactions": []
+    },
+    {
+      "id": "1524026769613783132",
+      "user": "Defender",
+      "message": "spaceshipearth.org domain (currently down but used to have content) https://web.archive.org/web/20021209031052/http://www.spaceshipearth.org/LIFESUPPORT/lss.html",
+      "timestamp": "2026-07-07T12:18:16.924000+00:00",
+      "channel": "✍️defenders-log",
+      "mentions": [],
+      "reply_to": null,
+      "reactions": []
+    },
+    {
+      "id": "1524025499926663333",
+      "user": "Defender",
+      "message": "core (minimum 80 interactions)",
+      "timestamp": "2026-07-07T12:13:14.207000+00:00",
+      "channel": "general",
+      "mentions": [],
+      "reply_to": null,
+      "reactions": []
+    },
+    {
+      "id": "1524025257558540348",
+      "user": "Defender",
+      "message": "this is good @user - I just gave it access to all channels",
+      "timestamp": "2026-07-07T12:12:16.422000+00:00",
+      "channel": "general",
+      "mentions": [
+        "leo.guinan"
+      ],
+      "reply_to": null,
+      "reactions": []
+    },
+    {
+      "id": "1524019916569575474",
+      "user": "leo.guinan",
+      "message": "and first report is available based on patterns observed. recommended adjustments to the onboarding process. https://github.com/leo-guinan/ori-discord-beamline-baseline/blob/main/docs/ONBOARDING_LENS_REPORT.md",
+      "timestamp": "2026-07-07T11:51:03.031000+00:00",
+      "channel": "general",
+      "mentions": [],
+      "reply_to": null,
+      "reactions": []
+    },
+    {
+      "id": "1524008127903830118",
+      "user": "leo.guinan",
+      "message": "core (minimum 80 interactions)",
+      "timestamp": "2026-07-07T11:04:12.394000+00:00",
+      "channel": "general",
+      "mentions": [],
+      "reply_to": null,
+      "reactions": []
+    },
+    {
+      "id": "1524008041438249112",
+      "user": "leo.guinan",
+      "message": "full network visualization (from available data)",
+      "timestamp": "2026-07-07T11:03:51.779000+00:00",
+      "channel": "general",
+      "mentions": [],
+      "reply_to": null,
+      "reactions": []
+    },
+    {
+      "id": "1524005678690074674",
+      "user": "leo.guinan",
+      "message": "Here's the repo. right now, only have access to a handful of channels. I think you need to change the permissions to get the rest. but the pipeline is hooked up and the initial analysis was run.  https://github.com/leo-guinan/ori-discord-beamline-baseline/blob/main/data/public/channels_visible.csv",
+      "timestamp": "2026-07-07T10:54:28.456000+00:00",
+      "channel": "general",
+      "mentions": [
+        "Defender"
+      ],
+      "reply_to": "1523783009206145174",
+      "reactions": []
+    },
+    {
+      "id": "1523990546601869412",
+      "user": "Kattt",
+      "message": "",
+      "timestamp": "2026-07-07T09:54:20.685000+00:00",
+      "channel": "kattt-log",
+      "mentions": [
+        "Defender"
+      ],
+      "reply_to": "1523830786522873996",
+      "reactions": []
+    },
+    {
+      "id": "1523990516369461269",
+      "user": "Kattt",
+      "message": "DO IT DO IT DO IT",
+      "timestamp": "2026-07-07T09:54:13.477000+00:00",
+      "channel": "kattt-log",
+      "mentions": [
+        "Defender"
+      ],
+      "reply_to": "1523830786522873996",
+      "reactions": []
+    },
+    {
+      "id": "1523856559799664701",
+      "user": "Nevereatcars",
+      "message": "thanks and sorry",
+      "timestamp": "2026-07-07T01:01:55.742000+00:00",
+      "channel": "✍️eval-log",
+      "mentions": [],
+      "reply_to": null,
+      "reactions": []
+    },
+    {
+      "id": "1523855468672581704",
+      "user": "Nevereatcars",
+      "message": "one or two of the confusing things i've said to you have been influenced by this misassumption",
+      "timestamp": "2026-07-07T00:57:35.597000+00:00",
+      "channel": "✍️eval-log",
+      "mentions": [],
+      "reply_to": null,
+      "reactions": []
+    },
+    {
+      "id": "1523855358555066369",
+      "user": "Nevereatcars",
+      "message": "embarassing x.x",
+      "timestamp": "2026-07-07T00:57:09.343000+00:00",
+      "channel": "✍️eval-log",
+      "mentions": [],
+      "reply_to": null,
+      "reactions": []
+    },
+    {
+      "id": "1523830786522873996",
+      "user": "Defender",
+      "message": "Curious if it will change anything if Defender visits light haven end of July",
+      "timestamp": "2026-07-06T23:19:30.914000+00:00",
+      "channel": "kattt-log",
+      "mentions": [],
+      "reply_to": null,
+      "reactions": []
+    },
+    {
+      "id": "1523787041656275084",
+      "user": "leo.guinan",
+      "message": "Yes, I’m setting it up to dump to a repo and then periodically update. And everyone will be able to pull copies and run their own analysis on everything. I’ll add slash commands too that anyone can use that can pull context into a conversation easily. \n\nHave a swim meet for my son tonight so the dump should be available tomorrow.",
+      "timestamp": "2026-07-06T20:25:41.325000+00:00",
+      "channel": "general",
+      "mentions": [
+        "Defender"
+      ],
+      "reply_to": "1523783009206145174",
+      "reactions": []
+    },
+    {
+      "id": "1523783009206145174",
+      "user": "Defender",
+      "message": "does this make the discord text available somewhere I can access \n\n(this would be nice to consume into other projects we have lined up, cc @user @user . This is the \"basic\" modular pipeline I wanted to see that I think will unlock a lot of analysis. If there's a simple bot you can add to your discord and out comes a simple json served over an API with no auth)",
+      "timestamp": "2026-07-06T20:09:39.914000+00:00",
+      "channel": "general",
+      "mentions": [
+        "olivia.",
+        "Benjamin Isaac"
+      ],
+      "reply_to": null,
+      "reactions": []
+    },
+    {
+      "id": "1523782497190674486",
+      "user": "Defender",
+      "message": "@user your bot is in ^",
+      "timestamp": "2026-07-06T20:07:37.840000+00:00",
+      "channel": "general",
+      "mentions": [
+        "leo.guinan"
+      ],
+      "reply_to": null,
+      "reactions": []
+    },
+    {
+      "id": "1523778200759701676",
+      "user": "eval laden",
+      "message": "that's not me but I'm glad he's ok",
+      "timestamp": "2026-07-06T19:50:33.491000+00:00",
+      "channel": "✍️eval-log",
+      "mentions": [],
+      "reply_to": null,
+      "reactions": []
+    },
+    {
+      "id": "1523777847137665175",
+      "user": "eval laden",
+      "message": "I think you know a guy who knows a guy who knows me",
+      "timestamp": "2026-07-06T19:49:09.181000+00:00",
+      "channel": "✍️eval-log",
+      "mentions": [
+        "Nevereatcars"
+      ],
+      "reply_to": "1523722740685869128",
+      "reactions": []
+    },
+    {
+      "id": "1523777607080870130",
+      "user": "eval laden",
+      "message": "",
+      "timestamp": "2026-07-06T19:48:11.947000+00:00",
+      "channel": "✍️eval-log",
+      "mentions": [],
+      "reply_to": "1480305311305826536",
+      "reactions": []
+    },
+    {
+      "id": "1523775535816376381",
+      "user": "Defender",
+      "message": "done",
+      "timestamp": "2026-07-06T19:39:58.119000+00:00",
+      "channel": "⚙️leo-log",
+      "mentions": [],
+      "reply_to": null,
+      "reactions": [
+        "❤️"
+      ]
+    },
+    {
+      "id": "1523775498273161426",
+      "user": "Beamline Network Analysis",
+      "message": "",
+      "timestamp": "2026-07-06T19:39:49.168000+00:00",
+      "channel": "general",
+      "mentions": [],
+      "reply_to": null,
+      "reactions": []
+    },
+    {
+      "id": "1523774975738118164",
+      "user": "leo.guinan",
+      "message": "@user if you have a chance, could you visit this link and approve the access? I want to create an export of the server: https://beamline-api.metaspn.network/discord/install",
+      "timestamp": "2026-07-06T19:37:44.586000+00:00",
+      "channel": "⚙️leo-log",
+      "mentions": [
+        "Defender"
+      ],
+      "reply_to": null,
+      "reactions": []
+    },
+    {
+      "id": "1523765693949153442",
+      "user": "zby",
+      "message": "About - The Psyop Report",
+      "timestamp": "2026-07-06T19:00:51.635000+00:00",
+      "channel": "🧙🔬ματταθίας-log",
+      "mentions": [],
+      "reply_to": null,
+      "reactions": []
+    },
+    {
+      "id": "1523743411994230994",
+      "user": "leo.guinan",
+      "message": "ok, just submitted my solution.",
+      "timestamp": "2026-07-06T17:32:19.203000+00:00",
+      "channel": "⚙️leo-log",
+      "mentions": [],
+      "reply_to": null,
+      "reactions": []
+    },
+    {
+      "id": "1523722740685869128",
+      "user": "Nevereatcars",
+      "message": "<:chibisleepy:486970435116728320> hey do you play the video game i play, Rivals of Aether 2? during my manic episode, i was 100% convinced that your steam account is \"Denal Lives\" and that we ran into each other on ranked mode once or twice",
+      "timestamp": "2026-07-06T16:10:10.779000+00:00",
+      "channel": "✍️eval-log",
+      "mentions": [],
+      "reply_to": null,
+      "reactions": []
+    }
+  ]
+}

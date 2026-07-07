@@ -12,6 +12,8 @@ raw/
 .env
 *.env
 
-# Large generated content export (issue #1): full message history.
-# Regenerate with scripts/generate_content.sh; not stored in git.
-data/public/content/
+# NOTE: data/public/content/*.json (the issue #1 message blobs) ARE committed.
+# They are public Discord content (pseudonymous handles only, no user IDs,
+# no credentials — see docs/CONTENT_COMPLIANCE.md). The global secret scanner
+# flags the public URLs inside message text as high-entropy false positives;
+# commits use GIT_ALLOW_SECRETS=1 with that documented rationale.
