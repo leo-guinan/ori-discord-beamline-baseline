@@ -1,0 +1,3357 @@
+{
+  "title": "ORI Discord direct interaction graph (anonymous public-safe)",
+  "privacy": "public-safe anonymous labels; no Discord IDs or message content",
+  "generated_at": "2026-07-07T11:00:43.065948+00:00",
+  "visible_node_count": 80,
+  "total_direct_pairs": 359,
+  "total_direct_interactions": 5848.0,
+  "note": "Edges aggregate direct reply, mention, and reaction interactions. Edge width is proportional to log(number of interactions). Co-presence edges are excluded because they are weaker evidence.",
+  "nodes": [
+    {
+      "id": "user_001",
+      "label": "user_001",
+      "x": 682.66,
+      "y": 462.47,
+      "degree": 2850.0,
+      "messages": 2412
+    },
+    {
+      "id": "user_002",
+      "label": "user_002",
+      "x": 632.22,
+      "y": 452.18,
+      "degree": 1067.0,
+      "messages": 3071
+    },
+    {
+      "id": "user_003",
+      "label": "user_003",
+      "x": 681.72,
+      "y": 507.46,
+      "degree": 750.0,
+      "messages": 1253
+    },
+    {
+      "id": "user_004",
+      "label": "user_004",
+      "x": 773.7,
+      "y": 562.99,
+      "degree": 686.0,
+      "messages": 780
+    },
+    {
+      "id": "user_005",
+      "label": "user_005",
+      "x": 753.12,
+      "y": 432.04,
+      "degree": 631.0,
+      "messages": 843
+    },
+    {
+      "id": "user_006",
+      "label": "user_006",
+      "x": 671.31,
+      "y": 337.01,
+      "degree": 442.0,
+      "messages": 716
+    },
+    {
+      "id": "user_007",
+      "label": "user_007",
+      "x": 800.52,
+      "y": 396.38,
+      "degree": 405.0,
+      "messages": 338
+    },
+    {
+      "id": "user_008",
+      "label": "user_008",
+      "x": 800.99,
+      "y": 456.72,
+      "degree": 365.0,
+      "messages": 522
+    },
+    {
+      "id": "user_009",
+      "label": "user_009",
+      "x": 770.82,
+      "y": 509.95,
+      "degree": 363.0,
+      "messages": 247
+    },
+    {
+      "id": "user_010",
+      "label": "user_010",
+      "x": 731.72,
+      "y": 469.32,
+      "degree": 351.0,
+      "messages": 194
+    },
+    {
+      "id": "user_011",
+      "label": "user_011",
+      "x": 656.69,
+      "y": 568.44,
+      "degree": 341.0,
+      "messages": 160
+    },
+    {
+      "id": "user_012",
+      "label": "user_012",
+      "x": 717.12,
+      "y": 558.35,
+      "degree": 302.0,
+      "messages": 208
+    },
+    {
+      "id": "user_013",
+      "label": "user_013",
+      "x": 848.01,
+      "y": 485.11,
+      "degree": 283.0,
+      "messages": 226
+    },
+    {
+      "id": "user_014",
+      "label": "user_014",
+      "x": 819.96,
+      "y": 536.59,
+      "degree": 278.0,
+      "messages": 268
+    },
+    {
+      "id": "user_015",
+      "label": "user_015",
+      "x": 607.17,
+      "y": 516.24,
+      "degree": 260.0,
+      "messages": 181
+    },
+    {
+      "id": "user_016",
+      "label": "user_016",
+      "x": 718.96,
+      "y": 393.07,
+      "degree": 226.0,
+      "messages": 143
+    },
+    {
+      "id": "user_017",
+      "label": "user_017",
+      "x": 913.73,
+      "y": 504.81,
+      "degree": 120.0,
+      "messages": 61
+    },
+    {
+      "id": "user_018",
+      "label": "user_018",
+      "x": 697.83,
+      "y": 604.49,
+      "degree": 110.0,
+      "messages": 70
+    },
+    {
+      "id": "user_019",
+      "label": "user_019",
+      "x": 762.65,
+      "y": 623.88,
+      "degree": 106.0,
+      "messages": 35
+    },
+    {
+      "id": "user_020",
+      "label": "user_020",
+      "x": 852.91,
+      "y": 420.24,
+      "degree": 85.0,
+      "messages": 71
+    },
+    {
+      "id": "user_021",
+      "label": "user_021",
+      "x": 636.87,
+      "y": 702.31,
+      "degree": 84.0,
+      "messages": 66
+    },
+    {
+      "id": "user_022",
+      "label": "user_022",
+      "x": 536.37,
+      "y": 637.09,
+      "degree": 81.0,
+      "messages": 66
+    },
+    {
+      "id": "user_023",
+      "label": "user_023",
+      "x": 797.35,
+      "y": 328.36,
+      "degree": 78.0,
+      "messages": 37
+    },
+    {
+      "id": "user_024",
+      "label": "user_024",
+      "x": 512.61,
+      "y": 402.22,
+      "degree": 74.0,
+      "messages": 56
+    },
+    {
+      "id": "user_025",
+      "label": "user_025",
+      "x": 602.94,
+      "y": 579.54,
+      "degree": 65.0,
+      "messages": 31
+    },
+    {
+      "id": "user_026",
+      "label": "user_026",
+      "x": 911.97,
+      "y": 647.14,
+      "degree": 63.0,
+      "messages": 44
+    },
+    {
+      "id": "user_027",
+      "label": "user_027",
+      "x": 636.69,
+      "y": 377.44,
+      "degree": 56.0,
+      "messages": 160
+    },
+    {
+      "id": "user_028",
+      "label": "user_028",
+      "x": 866.95,
+      "y": 571.41,
+      "degree": 53.0,
+      "messages": 35
+    },
+    {
+      "id": "user_029",
+      "label": "user_029",
+      "x": 834.85,
+      "y": 635.3,
+      "degree": 52.0,
+      "messages": 100
+    },
+    {
+      "id": "user_030",
+      "label": "user_030",
+      "x": 567.15,
+      "y": 324.55,
+      "degree": 49.0,
+      "messages": 36
+    },
+    {
+      "id": "user_031",
+      "label": "user_031",
+      "x": 687.24,
+      "y": 661.56,
+      "degree": 47.0,
+      "messages": 192
+    },
+    {
+      "id": "user_032",
+      "label": "user_032",
+      "x": 571.35,
+      "y": 455.64,
+      "degree": 43.0,
+      "messages": 35
+    },
+    {
+      "id": "user_033",
+      "label": "user_033",
+      "x": 608.31,
+      "y": 649.74,
+      "degree": 42.0,
+      "messages": 63
+    },
+    {
+      "id": "user_034",
+      "label": "user_034",
+      "x": 790.15,
+      "y": 715.79,
+      "degree": 42.0,
+      "messages": 41
+    },
+    {
+      "id": "user_035",
+      "label": "user_035",
+      "x": 485.49,
+      "y": 601.85,
+      "degree": 42.0,
+      "messages": 18
+    },
+    {
+      "id": "user_036",
+      "label": "user_036",
+      "x": 561.48,
+      "y": 388.56,
+      "degree": 40.0,
+      "messages": 43
+    },
+    {
+      "id": "user_037",
+      "label": "user_037",
+      "x": 719.33,
+      "y": 728.74,
+      "degree": 40.0,
+      "messages": 20
+    },
+    {
+      "id": "user_038",
+      "label": "user_038",
+      "x": 498.04,
+      "y": 323.62,
+      "degree": 35.0,
+      "messages": 21
+    },
+    {
+      "id": "user_039",
+      "label": "user_039",
+      "x": 538.77,
+      "y": 562.8,
+      "degree": 33.0,
+      "messages": 29
+    },
+    {
+      "id": "user_040",
+      "label": "user_040",
+      "x": 619.73,
+      "y": 767.17,
+      "degree": 32.0,
+      "messages": 33
+    },
+    {
+      "id": "user_041",
+      "label": "user_041",
+      "x": 524.97,
+      "y": 730.08,
+      "degree": 32.0,
+      "messages": 21
+    },
+    {
+      "id": "user_042",
+      "label": "user_042",
+      "x": 422.57,
+      "y": 668.78,
+      "degree": 31.0,
+      "messages": 17
+    },
+    {
+      "id": "user_043",
+      "label": "user_043",
+      "x": 525.61,
+      "y": 500.82,
+      "degree": 31.0,
+      "messages": 14
+    },
+    {
+      "id": "user_044",
+      "label": "user_044",
+      "x": 388.81,
+      "y": 552.44,
+      "degree": 31.0,
+      "messages": 13
+    },
+    {
+      "id": "user_045",
+      "label": "user_045",
+      "x": 746.23,
+      "y": 295.86,
+      "degree": 30.0,
+      "messages": 19
+    },
+    {
+      "id": "user_046",
+      "label": "user_046",
+      "x": 480.58,
+      "y": 458.93,
+      "degree": 30.0,
+      "messages": 14
+    },
+    {
+      "id": "user_047",
+      "label": "user_047",
+      "x": 404.02,
+      "y": 471.97,
+      "degree": 27.0,
+      "messages": 14
+    },
+    {
+      "id": "user_048",
+      "label": "user_048",
+      "x": 694.64,
+      "y": 248.8,
+      "degree": 27.0,
+      "messages": 13
+    },
+    {
+      "id": "user_049",
+      "label": "user_049",
+      "x": 444.84,
+      "y": 377.45,
+      "degree": 26.0,
+      "messages": 11
+    },
+    {
+      "id": "user_050",
+      "label": "user_050",
+      "x": 537.18,
+      "y": 267.25,
+      "degree": 24.0,
+      "messages": 22
+    },
+    {
+      "id": "user_051",
+      "label": "user_051",
+      "x": 450.4,
+      "y": 545.11,
+      "degree": 22.0,
+      "messages": 20
+    },
+    {
+      "id": "user_052",
+      "label": "user_052",
+      "x": 935.97,
+      "y": 341.97,
+      "degree": 22.0,
+      "messages": 17
+    },
+    {
+      "id": "user_053",
+      "label": "user_053",
+      "x": 624.04,
+      "y": 269.65,
+      "degree": 19.0,
+      "messages": 8
+    },
+    {
+      "id": "user_054",
+      "label": "user_054",
+      "x": 441.33,
+      "y": 283.74,
+      "degree": 17.0,
+      "messages": 15
+    },
+    {
+      "id": "user_055",
+      "label": "user_055",
+      "x": 982.07,
+      "y": 575.21,
+      "degree": 16.0,
+      "messages": 8
+    },
+    {
+      "id": "user_056",
+      "label": "user_056",
+      "x": 360.56,
+      "y": 403.04,
+      "degree": 16.0,
+      "messages": 8
+    },
+    {
+      "id": "user_057",
+      "label": "user_057",
+      "x": 360.78,
+      "y": 333.27,
+      "degree": 14.0,
+      "messages": 30
+    },
+    {
+      "id": "user_058",
+      "label": "user_058",
+      "x": 698.86,
+      "y": 172.65,
+      "degree": 14.0,
+      "messages": 8
+    },
+    {
+      "id": "user_059",
+      "label": "user_059",
+      "x": 597.09,
+      "y": 202.26,
+      "degree": 14.0,
+      "messages": 7
+    },
+    {
+      "id": "user_060",
+      "label": "user_060",
+      "x": 859.44,
+      "y": 260.38,
+      "degree": 13.0,
+      "messages": 6
+    },
+    {
+      "id": "user_061",
+      "label": "user_061",
+      "x": 621.89,
+      "y": 127.47,
+      "degree": 12.0,
+      "messages": 12
+    },
+    {
+      "id": "user_062",
+      "label": "user_062",
+      "x": 425.22,
+      "y": 195.41,
+      "degree": 11.0,
+      "messages": 4
+    },
+    {
+      "id": "user_063",
+      "label": "user_063",
+      "x": 768.12,
+      "y": 844.87,
+      "degree": 10.0,
+      "messages": 5
+    },
+    {
+      "id": "user_064",
+      "label": "user_064",
+      "x": 514.35,
+      "y": 157.12,
+      "degree": 9.0,
+      "messages": 6
+    },
+    {
+      "id": "user_065",
+      "label": "user_065",
+      "x": 974.35,
+      "y": 447.54,
+      "degree": 9.0,
+      "messages": 5
+    },
+    {
+      "id": "user_066",
+      "label": "user_066",
+      "x": 961.73,
+      "y": 253.77,
+      "degree": 8.0,
+      "messages": 8
+    },
+    {
+      "id": "user_067",
+      "label": "user_067",
+      "x": 700.88,
+      "y": 89.04,
+      "degree": 8.0,
+      "messages": 4
+    },
+    {
+      "id": "user_068",
+      "label": "user_068",
+      "x": 781.64,
+      "y": 183.19,
+      "degree": 7.0,
+      "messages": 13
+    },
+    {
+      "id": "user_069",
+      "label": "user_069",
+      "x": 1039.18,
+      "y": 320.22,
+      "degree": 7.0,
+      "messages": 6
+    },
+    {
+      "id": "user_070",
+      "label": "user_070",
+      "x": 681.12,
+      "y": 836.49,
+      "degree": 7.0,
+      "messages": 5
+    },
+    {
+      "id": "user_071",
+      "label": "user_071",
+      "x": 812.9,
+      "y": 92.3,
+      "degree": 7.0,
+      "messages": 5
+    },
+    {
+      "id": "user_072",
+      "label": "user_072",
+      "x": 893.71,
+      "y": 155.64,
+      "degree": 6.0,
+      "messages": 3
+    },
+    {
+      "id": "user_073",
+      "label": "user_073",
+      "x": 1083.4,
+      "y": 496.39,
+      "degree": 6.0,
+      "messages": 2
+    },
+    {
+      "id": "user_074",
+      "label": "user_074",
+      "x": 1094.7,
+      "y": 398.23,
+      "degree": 5.0,
+      "messages": 6
+    },
+    {
+      "id": "user_075",
+      "label": "user_075",
+      "x": 1007.98,
+      "y": 182.08,
+      "degree": 5.0,
+      "messages": 1
+    },
+    {
+      "id": "user_076",
+      "label": "user_076",
+      "x": 417.83,
+      "y": 853.28,
+      "degree": 4.0,
+      "messages": 6
+    },
+    {
+      "id": "user_077",
+      "label": "user_077",
+      "x": 939.55,
+      "y": 758.03,
+      "degree": 4.0,
+      "messages": 5
+    },
+    {
+      "id": "user_078",
+      "label": "user_078",
+      "x": 1044.89,
+      "y": 674.29,
+      "degree": 4.0,
+      "messages": 1
+    },
+    {
+      "id": "user_079",
+      "label": "user_079",
+      "x": 1127.98,
+      "y": 588.94,
+      "degree": 3.0,
+      "messages": 3
+    },
+    {
+      "id": "user_080",
+      "label": "user_080",
+      "x": 895.25,
+      "y": 859.59,
+      "degree": 3.0,
+      "messages": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "user_006",
+      "target": "user_002",
+      "weight": 292.0,
+      "reply": 146.0,
+      "mention": 146.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_004",
+      "weight": 281.0,
+      "reply": 118.0,
+      "mention": 163.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_008",
+      "weight": 253.0,
+      "reply": 113.0,
+      "mention": 140.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_003",
+      "weight": 217.0,
+      "reply": 102.0,
+      "mention": 115.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_003",
+      "target": "user_005",
+      "weight": 170.0,
+      "reply": 85.0,
+      "mention": 85.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_002",
+      "weight": 161.0,
+      "reply": 85.0,
+      "mention": 76.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_004",
+      "target": "user_002",
+      "weight": 151.0,
+      "reply": 79.0,
+      "mention": 72.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_011",
+      "target": "user_001",
+      "weight": 142.0,
+      "reply": 62.0,
+      "mention": 80.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_015",
+      "weight": 137.0,
+      "reply": 59.0,
+      "mention": 78.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_009",
+      "weight": 137.0,
+      "reply": 62.0,
+      "mention": 75.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_006",
+      "weight": 126.0,
+      "reply": 57.0,
+      "mention": 69.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_003",
+      "target": "user_002",
+      "weight": 121.0,
+      "reply": 61.0,
+      "mention": 60.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_005",
+      "weight": 112.0,
+      "reply": 51.0,
+      "mention": 61.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_010",
+      "weight": 106.0,
+      "reply": 41.0,
+      "mention": 65.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_013",
+      "target": "user_001",
+      "weight": 99.0,
+      "reply": 38.0,
+      "mention": 61.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_007",
+      "weight": 95.0,
+      "reply": 43.0,
+      "mention": 52.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_008",
+      "target": "user_002",
+      "weight": 87.0,
+      "reply": 44.0,
+      "mention": 43.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_004",
+      "target": "user_012",
+      "weight": 76.0,
+      "reply": 37.0,
+      "mention": 39.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_014",
+      "weight": 70.0,
+      "reply": 30.0,
+      "mention": 40.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_005",
+      "target": "user_009",
+      "weight": 68.0,
+      "reply": 34.0,
+      "mention": 34.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_007",
+      "target": "user_005",
+      "weight": 63.0,
+      "reply": 28.0,
+      "mention": 35.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_007",
+      "target": "user_014",
+      "weight": 63.0,
+      "reply": 29.0,
+      "mention": 34.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_004",
+      "target": "user_017",
+      "weight": 59.0,
+      "reply": 28.0,
+      "mention": 31.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_023",
+      "weight": 57.0,
+      "reply": 27.0,
+      "mention": 30.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_007",
+      "target": "user_003",
+      "weight": 56.0,
+      "reply": 28.0,
+      "mention": 28.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_014",
+      "target": "user_012",
+      "weight": 53.0,
+      "reply": 25.0,
+      "mention": 28.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_011",
+      "target": "user_005",
+      "weight": 51.0,
+      "reply": 25.0,
+      "mention": 26.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_016",
+      "target": "user_001",
+      "weight": 49.0,
+      "reply": 21.0,
+      "mention": 28.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_004",
+      "target": "user_026",
+      "weight": 46.0,
+      "reply": 23.0,
+      "mention": 23.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_005",
+      "target": "user_002",
+      "weight": 45.0,
+      "reply": 24.0,
+      "mention": 21.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_018",
+      "weight": 45.0,
+      "reply": 19.0,
+      "mention": 26.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_019",
+      "weight": 40.0,
+      "reply": 8.0,
+      "mention": 32.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_022",
+      "weight": 40.0,
+      "reply": 12.0,
+      "mention": 28.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_024",
+      "target": "user_002",
+      "weight": 40.0,
+      "reply": 18.0,
+      "mention": 22.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_012",
+      "weight": 39.0,
+      "reply": 19.0,
+      "mention": 20.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_010",
+      "target": "user_004",
+      "weight": 34.0,
+      "reply": 14.0,
+      "mention": 20.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_030",
+      "weight": 33.0,
+      "reply": 9.0,
+      "mention": 24.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_002",
+      "target": "user_031",
+      "weight": 33.0,
+      "reply": 16.0,
+      "mention": 17.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_003",
+      "target": "user_009",
+      "weight": 32.0,
+      "reply": 16.0,
+      "mention": 16.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_013",
+      "target": "user_014",
+      "weight": 32.0,
+      "reply": 16.0,
+      "mention": 16.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_016",
+      "target": "user_007",
+      "weight": 32.0,
+      "reply": 16.0,
+      "mention": 16.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_011",
+      "target": "user_021",
+      "weight": 30.0,
+      "reply": 15.0,
+      "mention": 15.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_004",
+      "target": "user_015",
+      "weight": 30.0,
+      "reply": 15.0,
+      "mention": 15.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_037",
+      "weight": 30.0,
+      "reply": 13.0,
+      "mention": 17.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_010",
+      "target": "user_012",
+      "weight": 29.0,
+      "reply": 13.0,
+      "mention": 16.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_029",
+      "target": "user_001",
+      "weight": 29.0,
+      "reply": 17.0,
+      "mention": 12.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_021",
+      "weight": 27.0,
+      "reply": 11.0,
+      "mention": 16.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_010",
+      "target": "user_007",
+      "weight": 27.0,
+      "reply": 12.0,
+      "mention": 15.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_017",
+      "weight": 26.0,
+      "reply": 9.0,
+      "mention": 17.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_003",
+      "target": "user_027",
+      "weight": 26.0,
+      "reply": 13.0,
+      "mention": 13.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_007",
+      "target": "user_009",
+      "weight": 24.0,
+      "reply": 11.0,
+      "mention": 13.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_013",
+      "target": "user_005",
+      "weight": 24.0,
+      "reply": 12.0,
+      "mention": 12.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_016",
+      "target": "user_012",
+      "weight": 24.0,
+      "reply": 12.0,
+      "mention": 12.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_034",
+      "weight": 23.0,
+      "reply": 4.0,
+      "mention": 19.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_011",
+      "target": "user_015",
+      "weight": 23.0,
+      "reply": 11.0,
+      "mention": 12.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_019",
+      "target": "user_002",
+      "weight": 23.0,
+      "reply": 12.0,
+      "mention": 11.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_025",
+      "weight": 22.0,
+      "reply": 8.0,
+      "mention": 14.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_035",
+      "target": "user_003",
+      "weight": 21.0,
+      "reply": 11.0,
+      "mention": 10.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_010",
+      "target": "user_009",
+      "weight": 21.0,
+      "reply": 7.0,
+      "mention": 14.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_013",
+      "target": "user_007",
+      "weight": 21.0,
+      "reply": 10.0,
+      "mention": 11.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_042",
+      "weight": 20.0,
+      "reply": 3.0,
+      "mention": 17.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_044",
+      "target": "user_002",
+      "weight": 20.0,
+      "reply": 10.0,
+      "mention": 10.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_047",
+      "weight": 20.0,
+      "reply": 9.0,
+      "mention": 11.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_035",
+      "weight": 20.0,
+      "reply": 9.0,
+      "mention": 11.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_036",
+      "weight": 19.0,
+      "reply": 6.0,
+      "mention": 13.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_038",
+      "weight": 19.0,
+      "reply": 6.0,
+      "mention": 13.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_039",
+      "weight": 19.0,
+      "reply": 9.0,
+      "mention": 10.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_016",
+      "target": "user_025",
+      "weight": 19.0,
+      "reply": 8.0,
+      "mention": 11.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_046",
+      "weight": 18.0,
+      "reply": 4.0,
+      "mention": 14.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_032",
+      "weight": 18.0,
+      "reply": 4.0,
+      "mention": 14.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_016",
+      "target": "user_013",
+      "weight": 18.0,
+      "reply": 9.0,
+      "mention": 9.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_010",
+      "target": "user_002",
+      "weight": 17.0,
+      "reply": 8.0,
+      "mention": 9.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_013",
+      "target": "user_010",
+      "weight": 17.0,
+      "reply": 8.0,
+      "mention": 9.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_013",
+      "target": "user_020",
+      "weight": 17.0,
+      "reply": 6.0,
+      "mention": 11.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_048",
+      "weight": 16.0,
+      "reply": 7.0,
+      "mention": 9.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_003",
+      "target": "user_023",
+      "weight": 16.0,
+      "reply": 8.0,
+      "mention": 8.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_052",
+      "target": "user_005",
+      "weight": 15.0,
+      "reply": 6.0,
+      "mention": 9.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_018",
+      "target": "user_009",
+      "weight": 15.0,
+      "reply": 7.0,
+      "mention": 8.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_015",
+      "target": "user_024",
+      "weight": 14.0,
+      "reply": 7.0,
+      "mention": 7.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_010",
+      "target": "user_019",
+      "weight": 14.0,
+      "reply": 5.0,
+      "mention": 9.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_003",
+      "target": "user_033",
+      "weight": 14.0,
+      "reply": 7.0,
+      "mention": 7.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_024",
+      "weight": 13.0,
+      "reply": 5.0,
+      "mention": 8.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_051",
+      "weight": 13.0,
+      "reply": 3.0,
+      "mention": 10.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_003",
+      "target": "user_006",
+      "weight": 13.0,
+      "reply": 6.0,
+      "mention": 7.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_028",
+      "target": "user_002",
+      "weight": 13.0,
+      "reply": 6.0,
+      "mention": 7.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_049",
+      "weight": 13.0,
+      "reply": 5.0,
+      "mention": 8.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_010",
+      "target": "user_005",
+      "weight": 13.0,
+      "reply": 6.0,
+      "mention": 7.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_014",
+      "target": "user_009",
+      "weight": 13.0,
+      "reply": 6.0,
+      "mention": 7.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_011",
+      "target": "user_012",
+      "weight": 12.0,
+      "reply": 6.0,
+      "mention": 6.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_016",
+      "target": "user_003",
+      "weight": 12.0,
+      "reply": 6.0,
+      "mention": 6.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_007",
+      "target": "user_012",
+      "weight": 12.0,
+      "reply": 6.0,
+      "mention": 6.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_011",
+      "target": "user_045",
+      "weight": 12.0,
+      "reply": 6.0,
+      "mention": 6.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_059",
+      "weight": 12.0,
+      "reply": 5.0,
+      "mention": 7.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_022",
+      "target": "user_042",
+      "weight": 11.0,
+      "reply": 5.0,
+      "mention": 6.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_028",
+      "weight": 11.0,
+      "reply": 4.0,
+      "mention": 7.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_049",
+      "target": "user_002",
+      "weight": 11.0,
+      "reply": 6.0,
+      "mention": 5.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_011",
+      "target": "user_040",
+      "weight": 11.0,
+      "reply": 5.0,
+      "mention": 6.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_041",
+      "target": "user_040",
+      "weight": 11.0,
+      "reply": 5.0,
+      "mention": 6.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_062",
+      "target": "user_001",
+      "weight": 11.0,
+      "reply": 5.0,
+      "mention": 6.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_061",
+      "weight": 11.0,
+      "reply": 3.0,
+      "mention": 8.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_015",
+      "target": "user_018",
+      "weight": 11.0,
+      "reply": 5.0,
+      "mention": 6.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_005",
+      "target": "user_012",
+      "weight": 10.0,
+      "reply": 5.0,
+      "mention": 5.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_058",
+      "weight": 10.0,
+      "reply": 4.0,
+      "mention": 6.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_011",
+      "target": "user_041",
+      "weight": 10.0,
+      "reply": 5.0,
+      "mention": 5.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_010",
+      "target": "user_003",
+      "weight": 10.0,
+      "reply": 5.0,
+      "mention": 5.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_016",
+      "target": "user_009",
+      "weight": 10.0,
+      "reply": 3.0,
+      "mention": 7.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_013",
+      "target": "user_029",
+      "weight": 10.0,
+      "reply": 5.0,
+      "mention": 5.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_045",
+      "weight": 10.0,
+      "reply": 4.0,
+      "mention": 6.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_015",
+      "target": "user_012",
+      "weight": 10.0,
+      "reply": 5.0,
+      "mention": 5.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_026",
+      "target": "user_008",
+      "weight": 10.0,
+      "reply": 5.0,
+      "mention": 5.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_033",
+      "weight": 10.0,
+      "reply": 3.0,
+      "mention": 7.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_044",
+      "target": "user_001",
+      "weight": 9.0,
+      "reply": 2.0,
+      "mention": 7.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_020",
+      "weight": 9.0,
+      "reply": 1.0,
+      "mention": 8.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_043",
+      "weight": 9.0,
+      "reply": 3.0,
+      "mention": 6.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_016",
+      "target": "user_043",
+      "weight": 9.0,
+      "reply": 4.0,
+      "mention": 5.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_016",
+      "target": "user_010",
+      "weight": 9.0,
+      "reply": 4.0,
+      "mention": 5.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_010",
+      "target": "user_020",
+      "weight": 9.0,
+      "reply": 2.0,
+      "mention": 7.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_014",
+      "target": "user_017",
+      "weight": 9.0,
+      "reply": 3.0,
+      "mention": 6.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_013",
+      "target": "user_017",
+      "weight": 9.0,
+      "reply": 0,
+      "mention": 9.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_008",
+      "target": "user_017",
+      "weight": 9.0,
+      "reply": 4.0,
+      "mention": 5.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_010",
+      "target": "user_028",
+      "weight": 8.0,
+      "reply": 4.0,
+      "mention": 4.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_041",
+      "target": "user_012",
+      "weight": 8.0,
+      "reply": 4.0,
+      "mention": 4.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_011",
+      "target": "user_003",
+      "weight": 8.0,
+      "reply": 4.0,
+      "mention": 4.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_019",
+      "target": "user_009",
+      "weight": 8.0,
+      "reply": 4.0,
+      "mention": 4.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_018",
+      "target": "user_019",
+      "weight": 8.0,
+      "reply": 4.0,
+      "mention": 4.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_034",
+      "target": "user_021",
+      "weight": 7.0,
+      "reply": 3.0,
+      "mention": 4.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_038",
+      "target": "user_006",
+      "weight": 7.0,
+      "reply": 3.0,
+      "mention": 4.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_038",
+      "target": "user_002",
+      "weight": 7.0,
+      "reply": 2.0,
+      "mention": 5.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_047",
+      "target": "user_002",
+      "weight": 7.0,
+      "reply": 3.0,
+      "mention": 4.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_031",
+      "weight": 7.0,
+      "reply": 2.0,
+      "mention": 5.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_002",
+      "target": "user_012",
+      "weight": 7.0,
+      "reply": 4.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_064",
+      "weight": 7.0,
+      "reply": 4.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_071",
+      "weight": 7.0,
+      "reply": 3.0,
+      "mention": 4.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_010",
+      "target": "user_015",
+      "weight": 7.0,
+      "reply": 2.0,
+      "mention": 5.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_050",
+      "target": "user_002",
+      "weight": 7.0,
+      "reply": 4.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_040",
+      "weight": 7.0,
+      "reply": 1.0,
+      "mention": 6.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_016",
+      "target": "user_018",
+      "weight": 7.0,
+      "reply": 3.0,
+      "mention": 4.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_020",
+      "target": "user_009",
+      "weight": 7.0,
+      "reply": 1.0,
+      "mention": 6.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_005",
+      "target": "user_014",
+      "weight": 7.0,
+      "reply": 3.0,
+      "mention": 4.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_020",
+      "target": "user_005",
+      "weight": 7.0,
+      "reply": 3.0,
+      "mention": 4.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_060",
+      "weight": 7.0,
+      "reply": 3.0,
+      "mention": 4.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_030",
+      "target": "user_015",
+      "weight": 6.0,
+      "reply": 3.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_034",
+      "target": "user_019",
+      "weight": 6.0,
+      "reply": 3.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_063",
+      "target": "user_021",
+      "weight": 6.0,
+      "reply": 3.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_022",
+      "target": "user_021",
+      "weight": 6.0,
+      "reply": 3.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_011",
+      "target": "user_022",
+      "weight": 6.0,
+      "reply": 3.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_057",
+      "weight": 6.0,
+      "reply": 3.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_036",
+      "target": "user_051",
+      "weight": 6.0,
+      "reply": 3.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_011",
+      "target": "user_036",
+      "weight": 6.0,
+      "reply": 3.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_054",
+      "target": "user_002",
+      "weight": 6.0,
+      "reply": 4.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_010",
+      "target": "user_050",
+      "weight": 6.0,
+      "reply": 2.0,
+      "mention": 4.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_005",
+      "target": "user_039",
+      "weight": 6.0,
+      "reply": 3.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_003",
+      "target": "user_039",
+      "weight": 6.0,
+      "reply": 3.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_011",
+      "target": "user_014",
+      "weight": 6.0,
+      "reply": 3.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_003",
+      "target": "user_014",
+      "weight": 6.0,
+      "reply": 3.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_014",
+      "target": "user_027",
+      "weight": 6.0,
+      "reply": 3.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_005",
+      "target": "user_028",
+      "weight": 6.0,
+      "reply": 3.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_016",
+      "target": "user_005",
+      "weight": 6.0,
+      "reply": 3.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_005",
+      "target": "user_033",
+      "weight": 6.0,
+      "reply": 3.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_011",
+      "target": "user_034",
+      "weight": 5.0,
+      "reply": 2.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_075",
+      "weight": 5.0,
+      "reply": 1.0,
+      "mention": 4.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_068",
+      "weight": 5.0,
+      "reply": 2.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_067",
+      "weight": 5.0,
+      "reply": 2.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_056",
+      "weight": 5.0,
+      "reply": 1.0,
+      "mention": 4.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_050",
+      "target": "user_056",
+      "weight": 5.0,
+      "reply": 2.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_027",
+      "weight": 5.0,
+      "reply": 2.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_072",
+      "weight": 5.0,
+      "reply": 2.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_018",
+      "target": "user_043",
+      "weight": 5.0,
+      "reply": 2.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_066",
+      "target": "user_005",
+      "weight": 5.0,
+      "reply": 1.0,
+      "mention": 4.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_053",
+      "target": "user_003",
+      "weight": 5.0,
+      "reply": 2.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_025",
+      "target": "user_037",
+      "weight": 5.0,
+      "reply": 1.0,
+      "mention": 4.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_015",
+      "target": "user_021",
+      "weight": 4.0,
+      "reply": 2.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_063",
+      "weight": 4.0,
+      "reply": 0,
+      "mention": 4.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_022",
+      "target": "user_015",
+      "weight": 4.0,
+      "reply": 2.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_057",
+      "target": "user_036",
+      "weight": 4.0,
+      "reply": 2.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_065",
+      "weight": 4.0,
+      "reply": 0,
+      "mention": 4.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_004",
+      "target": "user_031",
+      "weight": 4.0,
+      "reply": 2.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_054",
+      "target": "user_032",
+      "weight": 4.0,
+      "reply": 0,
+      "mention": 4.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_050",
+      "weight": 4.0,
+      "reply": 0,
+      "mention": 4.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_011",
+      "target": "user_002",
+      "weight": 4.0,
+      "reply": 2.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_053",
+      "target": "user_001",
+      "weight": 4.0,
+      "reply": 1.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_026",
+      "weight": 4.0,
+      "reply": 1.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_032",
+      "target": "user_012",
+      "weight": 4.0,
+      "reply": 2.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_013",
+      "target": "user_011",
+      "weight": 4.0,
+      "reply": 2.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_029",
+      "target": "user_003",
+      "weight": 4.0,
+      "reply": 2.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_016",
+      "target": "user_052",
+      "weight": 4.0,
+      "reply": 2.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_010",
+      "target": "user_014",
+      "weight": 4.0,
+      "reply": 2.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_011",
+      "target": "user_020",
+      "weight": 4.0,
+      "reply": 2.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_069",
+      "weight": 4.0,
+      "reply": 0,
+      "mention": 4.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_013",
+      "target": "user_018",
+      "weight": 4.0,
+      "reply": 2.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_013",
+      "target": "user_028",
+      "weight": 4.0,
+      "reply": 2.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_007",
+      "target": "user_020",
+      "weight": 4.0,
+      "reply": 2.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_028",
+      "target": "user_012",
+      "weight": 4.0,
+      "reply": 2.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_013",
+      "target": "user_003",
+      "weight": 4.0,
+      "reply": 2.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_016",
+      "target": "user_053",
+      "weight": 4.0,
+      "reply": 2.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_013",
+      "target": "user_073",
+      "weight": 4.0,
+      "reply": 1.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_010",
+      "target": "user_055",
+      "weight": 4.0,
+      "reply": 2.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_055",
+      "target": "user_012",
+      "weight": 4.0,
+      "reply": 2.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_016",
+      "target": "user_060",
+      "weight": 4.0,
+      "reply": 2.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_033",
+      "target": "user_009",
+      "weight": 4.0,
+      "reply": 2.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_025",
+      "target": "user_003",
+      "weight": 4.0,
+      "reply": 2.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_025",
+      "target": "user_043",
+      "weight": 4.0,
+      "reply": 1.0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_025",
+      "target": "user_033",
+      "weight": 4.0,
+      "reply": 2.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_025",
+      "target": "user_009",
+      "weight": 4.0,
+      "reply": 2.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_076",
+      "target": "user_022",
+      "weight": 3.0,
+      "reply": 1.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_074",
+      "weight": 3.0,
+      "reply": 0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_015",
+      "target": "user_002",
+      "weight": 3.0,
+      "reply": 1.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_054",
+      "weight": 3.0,
+      "reply": 1.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_015",
+      "target": "user_005",
+      "weight": 3.0,
+      "reply": 1.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_078",
+      "weight": 3.0,
+      "reply": 0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_079",
+      "target": "user_001",
+      "weight": 3.0,
+      "reply": 1.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_070",
+      "weight": 3.0,
+      "reply": 0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_070",
+      "target": "user_018",
+      "weight": 3.0,
+      "reply": 1.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_015",
+      "target": "user_020",
+      "weight": 3.0,
+      "reply": 1.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_013",
+      "target": "user_055",
+      "weight": 3.0,
+      "reply": 1.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_055",
+      "target": "user_020",
+      "weight": 3.0,
+      "reply": 1.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_015",
+      "target": "user_009",
+      "weight": 3.0,
+      "reply": 1.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_011",
+      "target": "user_043",
+      "weight": 3.0,
+      "reply": 1.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_016",
+      "target": "user_032",
+      "weight": 3.0,
+      "reply": 1.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_080",
+      "weight": 3.0,
+      "reply": 1.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_020",
+      "target": "user_069",
+      "weight": 3.0,
+      "reply": 1.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_016",
+      "target": "user_017",
+      "weight": 3.0,
+      "reply": 0,
+      "mention": 3.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_016",
+      "target": "user_027",
+      "weight": 3.0,
+      "reply": 1.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_029",
+      "target": "user_005",
+      "weight": 3.0,
+      "reply": 2.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_033",
+      "target": "user_037",
+      "weight": 3.0,
+      "reply": 1.0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_011",
+      "target": "user_024",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_011",
+      "target": "user_019",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_015",
+      "target": "user_019",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_046",
+      "target": "user_022",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_030",
+      "target": "user_057",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_051",
+      "target": "user_021",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_044",
+      "target": "user_022",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_022",
+      "target": "user_057",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_068",
+      "target": "user_024",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_006",
+      "target": "user_067",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_002",
+      "target": "user_021",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_008",
+      "target": "user_032",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_064",
+      "target": "user_002",
+      "weight": 2.0,
+      "reply": 2.0,
+      "mention": 0,
+      "reaction": 0
+    },
+    {
+      "source": "user_010",
+      "target": "user_054",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_024",
+      "target": "user_054",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_010",
+      "target": "user_017",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_038",
+      "target": "user_056",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_010",
+      "target": "user_056",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_004",
+      "target": "user_006",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_049",
+      "target": "user_048",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_053",
+      "target": "user_002",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_065",
+      "target": "user_002",
+      "weight": 2.0,
+      "reply": 0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_030",
+      "target": "user_056",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_013",
+      "target": "user_074",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_030",
+      "target": "user_058",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_013",
+      "target": "user_026",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_010",
+      "target": "user_032",
+      "weight": 2.0,
+      "reply": 0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_046",
+      "target": "user_012",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_040",
+      "target": "user_012",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_041",
+      "target": "user_032",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_030",
+      "target": "user_048",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_050",
+      "target": "user_005",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_005",
+      "target": "user_048",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_018",
+      "target": "user_039",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_052",
+      "target": "user_009",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_018",
+      "target": "user_065",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_077",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_003",
+      "target": "user_077",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_020",
+      "target": "user_028",
+      "weight": 2.0,
+      "reply": 0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_055",
+      "target": "user_009",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_009",
+      "target": "user_032",
+      "weight": 2.0,
+      "reply": 0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_014",
+      "target": "user_032",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_029",
+      "target": "user_014",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_016",
+      "target": "user_066",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_018",
+      "target": "user_028",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_029",
+      "target": "user_010",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_048",
+      "target": "user_009",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_007",
+      "target": "user_027",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_020",
+      "target": "user_027",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_046",
+      "target": "user_027",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_046",
+      "target": "user_020",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_017",
+      "target": "user_012",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_013",
+      "target": "user_012",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_016",
+      "target": "user_014",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_010",
+      "target": "user_045",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_025",
+      "target": "user_027",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_013",
+      "target": "user_022",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_058",
+      "target": "user_027",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_053",
+      "target": "user_046",
+      "weight": 2.0,
+      "reply": 0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_053",
+      "target": "user_007",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_016",
+      "target": "user_045",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_073",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_029",
+      "target": "user_007",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_013",
+      "target": "user_045",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_005",
+      "target": "user_032",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_016",
+      "target": "user_048",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_009",
+      "target": "user_012",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_010",
+      "target": "user_060",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_020",
+      "target": "user_032",
+      "weight": 2.0,
+      "reply": 0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_020",
+      "target": "user_018",
+      "weight": 2.0,
+      "reply": 0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_004",
+      "target": "user_008",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_008",
+      "target": "user_028",
+      "weight": 2.0,
+      "reply": 0,
+      "mention": 2.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_023",
+      "target": "user_036",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_005",
+      "target": "user_023",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_003",
+      "target": "user_036",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_009",
+      "target": "user_027",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_009",
+      "target": "user_037",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_005",
+      "target": "user_027",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_007",
+      "target": "user_045",
+      "weight": 2.0,
+      "reply": 1.0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_030",
+      "target": "user_046",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_019",
+      "target": "user_051",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_001",
+      "target": "user_076",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_022",
+      "target": "user_036",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_067",
+      "target": "user_002",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_026",
+      "target": "user_028",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_034",
+      "target": "user_002",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_048",
+      "target": "user_002",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_005",
+      "target": "user_024",
+      "weight": 1.0,
+      "reply": 1.0,
+      "mention": 0,
+      "reaction": 0
+    },
+    {
+      "source": "user_041",
+      "target": "user_001",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_013",
+      "target": "user_040",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_030",
+      "target": "user_035",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_061",
+      "target": "user_020",
+      "weight": 1.0,
+      "reply": 1.0,
+      "mention": 0,
+      "reaction": 0
+    },
+    {
+      "source": "user_016",
+      "target": "user_031",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_010",
+      "target": "user_031",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_013",
+      "target": "user_066",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_020",
+      "target": "user_031",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_017",
+      "target": "user_027",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_016",
+      "target": "user_072",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_046",
+      "target": "user_003",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_070",
+      "target": "user_020",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_020",
+      "target": "user_078",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_020",
+      "target": "user_019",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_020",
+      "target": "user_065",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_052",
+      "target": "user_020",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_020",
+      "target": "user_014",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_020",
+      "target": "user_043",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_004",
+      "target": "user_022",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_059",
+      "target": "user_023",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_022",
+      "target": "user_009",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_033",
+      "target": "user_019",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_059",
+      "target": "user_018",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_013",
+      "target": "user_025",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    },
+    {
+      "source": "user_010",
+      "target": "user_018",
+      "weight": 1.0,
+      "reply": 0,
+      "mention": 1.0,
+      "reaction": 0
+    }
+  ]
+}
